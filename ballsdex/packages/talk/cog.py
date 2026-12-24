@@ -23,6 +23,9 @@ class Talk(commands.Cog):
         self.bot = bot
 
     @app_commands.command()
+    # Servers only: installed with the bot in a server, usable in server channels, not in DMs.
+    @app_commands.allowed_installs(guilds=True, users=False)
+    @app_commands.allowed_contexts(guilds=True, dms=False, private_channels=False)
     @app_commands.describe(
         message="What the bot should say",
         channel="Channel to send it in (defaults to this one)",
