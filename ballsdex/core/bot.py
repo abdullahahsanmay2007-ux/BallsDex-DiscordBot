@@ -67,6 +67,7 @@ DEFAULT_PACKAGES = (
     ("players", "ballsdex.packages.players"),
     ("trade", "ballsdex.packages.trade"),
     ("talk", "ballsdex.packages.talk"),
+    ("autoemoji", "ballsdex.packages.autoemoji"),
 )
 
 
